@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "WriteHealthcareReports",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject"
+      ],
+      "Resource": "arn:aws:s3:::REPLACE_WITH_REPORTS_BUCKET/reports/*"
+    },
+    {
+      "Sid": "WriteHealthcareMetadata",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:PutItem"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:REPLACE_WITH_REGION:REPLACE_WITH_ACCOUNT_ID:table/healthcare-reports",
+        "arn:aws:dynamodb:REPLACE_WITH_REGION:REPLACE_WITH_ACCOUNT_ID:table/healthcare-appointments"
+      ]
+    }
+  ]
+}

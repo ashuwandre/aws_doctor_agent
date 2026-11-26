@@ -1,0 +1,9 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Sid": "InvokeHealthcareAgentRuntime",
+    "Effect": "Allow",
+    "Action": ["bedrock-agentcore:InvokeAgentRuntime"],
+    "Resource": "REPLACE_WITH_AGENTCORE_RUNTIME_ARN"
+  }]
+}
